@@ -3,3 +3,9 @@
 .jj
 node_modules
 README.md
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx

@@ -24,7 +24,7 @@ Each webhook is written to stdout with its timestamp, method, URL, headers, and 
 
 ## Deploy to Fly.io
 
-Fly app names are globally unique. Change `app` in `fly.toml` if the included name is unavailable, then run:
+Fly app names are globally unique. Change `app` in `fly.toml` if the included name is unavailable. Store production credentials with `fly secrets set` rather than putting them in `fly.toml`, then run:
 
 ```sh
 fly auth login
