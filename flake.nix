@@ -26,6 +26,8 @@
             biome
             typescript
             typescript-language-server
+            flyctl
+            docker
           ];
         };
       }
