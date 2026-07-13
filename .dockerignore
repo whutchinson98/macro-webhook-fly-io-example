@@ -1,0 +1,5 @@
+.direnv
+.git
+.jj
+node_modules
+README.md
